@@ -33,6 +33,10 @@ Docker hub page: https://hub.docker.com/r/lakafior/lubimyczytac-abs
 - ISBN
 - Rectangle covers for audiobooks (if type: audiobook exsist for item)
 
+## Search API response
+
+The `GET /search?query=<title>&author=<author>` endpoint returns a `matches` array. Each match includes `authors` as an array of individual author names and `bookUrl` as the URL of the book page on LubimyCzytac. The legacy `author` field remains available as a comma-joined string for existing clients; clients that need to preserve author names containing commas should use `authors` instead.
+
 # Instructions
 
 ## How to run

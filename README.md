@@ -1,10 +1,3 @@
-Improvements over the original version:
-- additional sources for book cover
-- books without ISBN get a similarity penalty
-- error 429 (throttling) is handled
-- for books that have similarity >=0,95 and don't have ISBN, fake ISBN=0 is added (option useful when combined with "Skip matching books that already have an ISBN" option in ABS)
-
-
 # lubimyczytac-abs
 Audiobookshelf Custom Metadata Provider for https://lubimyczytac.pl
 Docker hub page: https://hub.docker.com/r/lakafior/lubimyczytac-abs
@@ -74,3 +67,9 @@ docker-compose up -d
 6. URL: http://your-ip:3000 or hostname, eg http://lubimyczytac-abs:3000 without trailing slash
 8. Authorization Header Value: whatever, but not blank, for example 00000
 9. Save
+
+# Improvements by [@TN-SKYC](https://github.com/TN-SKYC)
+- additional sources for book cover
+- books without ISBN get a similarity penalty
+- error 429 (throttling) is handled
+- for books that have similarity >=0,95 and don't have ISBN, fake ISBN=0 is added (option useful when combined with "Skip matching books that already have an ISBN" option in ABS)

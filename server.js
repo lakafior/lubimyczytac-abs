@@ -630,6 +630,8 @@ app.get("/search", async (req, res) => {
           title: book.title,
           subtitle: book.subtitle || undefined,
           author: book.authors.join(", "),
+          authors: book.authors,
+          bookUrl: book.url,
           narrator: book.narrator || undefined,
           publisher: book.publisher || undefined,
           originalTitle: book.originalTitle || undefined,
